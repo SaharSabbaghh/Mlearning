@@ -1,0 +1,14 @@
+.git
+.gitignore
+*.pptx
+*.tex
+*.md
+*.ipynb
+presentation_prompt.txt
+__pycache__
+*.pyc
+.pytest_cache
+.venv
+venv
+.env
+.cursor

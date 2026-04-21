@@ -1,0 +1,20 @@
+# App URL: https://ml-presentation.fly.dev
+# Fly app names cannot include dots; "ml.presentation.fly.dev" is not a valid app name.
+
+app = "ml-presentation"
+primary_region = "iad"
+
+[build]
+
+[http_service]
+  internal_port = 8501
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+
+[[vm]]
+  memory = "2gb"
+  cpus = 2
+  cpu_kind = "shared"
